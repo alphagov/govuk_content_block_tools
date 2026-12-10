@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3
+
+* Update dependencies
+
 ## 2.3.2
 
 * Update dependencies

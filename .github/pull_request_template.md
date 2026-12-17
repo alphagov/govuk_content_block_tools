@@ -1,1 +1,2 @@
-This repo is owned by the Content Reuse team. Please let us know in #govuk-publishing-content-reuse-dev when you raise any PRs.
+This repo is owned by the Classification Systems and Metadata team. Please let us
+know in #publishing-csmd-developers when you raise any PRs.
